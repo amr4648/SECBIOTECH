@@ -1,7 +1,7 @@
 # SECBIOTECH
 Question: If US companies could skip first and third quarter reports, which warnings would investors get? Late or never? 
 
-##Sample
+## Sample
 -US drug and biotech companies (SIC 2834 and 2836), filings from 2022 to 2025.
 - SEC full-text search found 228 new "substantial doubt" warnings. 62 of them were in first or third quarter reports.
 - "New" means none of the company's four previous quarterly or annual reports matched the search. It does not mean first ever: 10 of the final 33 used the words in an earlier report since 2020 (Capricor, Immunic, Forte, Viracta, AIM, CervoMed, Agenus, Omeros, Quoin, Cadrenal).
