@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+# Downloads and working files, including Tiingo prices and per-company returns
+work/
+px/
+sub/
+event.json
+stock_reactions.csv
+
+# Drafts and system files
+*.docx
+.DS_Store
+__pycache__/
+.venv/
